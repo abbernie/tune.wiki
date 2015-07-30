@@ -1,8 +1,14 @@
 ###Things we should do
 
-Concatenate files so not packaging with 3000 mtx files. ( Ben )
+Ben
 
-.key => function
+*Done - Concatenate files so not packaging with 3000 mtx files.*
+
+Andrew
+
+*Done - .key => function*
+
+*Done - Manage multiple octaves*
 
 bend function
 
@@ -14,8 +20,3 @@ API
   list of all the scales
 
 Demo
-
-
-parseFloat("BenSucks8000")
-8000
-
