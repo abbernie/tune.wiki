@@ -27,3 +27,7 @@ API
     list of all the scales
 
 Demo
+
+-MIDI input
+-scale drop down
+-sick graphics
