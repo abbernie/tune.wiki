@@ -4,7 +4,7 @@
 
 *Done - Concatenate files so not packaging with 3000 mtx files.*
 
-update loadScale for tunings.json
+*Done - update loadScale for tunings.json*
 
 ###Andrew
 
@@ -15,19 +15,19 @@ update loadScale for tunings.json
 bend function
 
 API
-
-  directions --
  
-    how to create things, 
+- *Done - how to create things*
 
-    how to use each function, 
+- *Done - how to use each function*
 
-    information about tuning and temperaments
+- information about tuning and temperaments
 
-    list of all the scales
+- list of all the scales
 
 Demo
 
--MIDI input
--scale drop down
--sick graphics
+- MIDI input
+
+- scale drop down
+
+- sick graphics
